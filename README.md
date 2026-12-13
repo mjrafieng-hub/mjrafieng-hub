@@ -12,9 +12,9 @@
 
   <!-- Dynamic Badges -->
   <p align="center">
-    <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?label=Followers&style=for-the-badge&color=24292e&logo=github" alt="Followers"/></a>
-    <a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories"><img src="https://img.shields.io/badge/Projects-FPGA%20%26%20ASIC-blue?style=for-the-badge&logo=microchip" alt="Projects"/></a>
-    <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
+    <a href="https://github.com/mjrafieng-hub"><img src="https://img.shields.io/github/followers/mjrafieng-hub?label=Followers&style=for-the-badge&color=24292e&logo=github" alt="Followers"/></a>
+    <a href="https://github.com/mjrafieng-hub?tab=repositories"><img src="https://img.shields.io/badge/Projects-FPGA%20%26%20ASIC-blue?style=for-the-badge&logo=microchip" alt="Projects"/></a>
+    <img src="https://komarev.com/ghpvc/?username=mjrafieng-hub&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="Profile Views"/>
   </p>
 
 </div>
