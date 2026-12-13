@@ -38,17 +38,13 @@ philosophy: "Bridging the gap between Low-Level Silicon Architecture and Machine
 
 ### 🛠️ Tech Stack & Hardware Toolchain
 
-<div align="center">
-
 | Domain | Technologies & Tools |
 | :--- | :--- |
-| **HDL & Hardware** | ![Verilog](https://img.shields.io/badge/Verilog-HDL-blue?style=flat-square&logo=microchip) ![VHDL](https://img.shields.io/badge/VHDL-Hardware-green?style=flat-square) ![FPGA](https://img.shields.io/badge/FPGA-Spartan--6-orange?style=flat-square) ![MIPS](https://img.shields.io/badge/Arch-MIPS32-red?style=flat-square) |
-| **EDA & Synthesis Tools** | ![Xilinx ISE](https://img.shields.io/badge/Xilinx-ISE%2014.7-blueviolet?style=flat-square) ![ModelSim](https://img.shields.io/badge/Siemens-ModelSim-informational?style=flat-square) ![VS Code](https://img.shields.io/badge/IDE-VS%20Code-007ACC?style=flat-square&logo=visual-studio-code) |
-| **Programming Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,python,matlab,bash" /> |
-| **Edge AI & Data Science** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,numpy" /> |
-| **Platforms & Version Control** | <img src="https://skillicons.dev/icons?i=linux,ubuntu,git,github" /> |
-
-</div>
+| **HDL & Hardware** | `Verilog HDL` `MIPS32 Architecture` `Spartan-6 FPGA` `Digital RTL` |
+| **EDA & Simulation** | `Xilinx ISE 14.7` `ModelSim` `QuestaSim` |
+| **Languages** | `C` `C++` `Python` `MIPS Assembly` `MATLAB` `Bash` |
+| **Data & Edge AI** | `OpenCV` `NumPy` `PyTorch / TinyML` `Remote Sensing (Sentinel-2)` |
+| **Tools & OS** | `Linux (Ubuntu/Arch)` `Git & GitHub` `VS Code` |
 
 ---
 ### ⚡ Fun Fact
