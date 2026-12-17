@@ -2,7 +2,7 @@
 
   <!-- Header Banner / Typing SVG Animation -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D2FF&center=true&vCenter=true&width=550&lines=Hi+there%2C+I'm+Javad+%F0%9F%91%8B;Digital+System+%26;Embedded+Systems+%7C+TinyML+%7C+Edge+AI+%F0%9F%A4%96" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D2FF&center=true&vCenter=true&width=550&lines=Hi+there%2C+I'm+Javad+%F0%9F%91%8B;Digital+System+%26Image+Processing;Embedded+Systems+%7C+TinyML+%7C+Edge+AI+%F0%9F%A4%96" alt="Typing SVG" />
   </a>
 
   <p align="center">
